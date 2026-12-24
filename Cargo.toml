@@ -1,0 +1,11 @@
+[package]
+default-run = "main"
+
+name = "aoc"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+
+[[bin]]
+name = "main"
+path = "src/main.rs"
